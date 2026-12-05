@@ -1,0 +1,3 @@
+Active Cookies: [ 'OCSESSID', 'language', 'currency' ]
+Page Title :My Account
+Video saved in standard location: /app/test-results/loginpage-Verify-Successfu-b5caa--Admin-User-via-auth-setup--chromium/videos/b70e97a78194f9ee91120e524606cbd9.webm
