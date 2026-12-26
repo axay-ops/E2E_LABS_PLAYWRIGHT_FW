@@ -1,0 +1,5 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","1966","Verify Successful login for Admin User","chromium","2026-12-26","passed","2026-12-26","","loginpage.spec.ts","",""
+"","912","Verify Successful login for Admin User (via auth setup)","chromium","2026-12-26","passed","2026-12-26","","loginpage.spec.ts","",""
+"","1966","Authenticate as Admin User","setup","2026-12-26","passed","2026-12-26","","auth.setup.ts","",""
+"","2004","Authenticate as Customer User","setup","2026-12-26","passed","2026-12-26","","auth.setup.ts","",""
